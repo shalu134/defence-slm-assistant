@@ -1,0 +1,8 @@
+pandas
+numpy
+transformers
+datasets
+torch
+scikit-learn
+sentence-transformers
+rough-score
