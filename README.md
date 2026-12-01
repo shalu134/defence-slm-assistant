@@ -44,3 +44,6 @@ This project is intended for public, unclassified defence policy and procurement
 # Project Status
 
 Prototype completed. Further testing and evaluation are required.
+# trained model
+download the trained model:
+[https://drive.google.com/file/d/1pcNPqlxxFuCKLFPeYbfKxfm_0LL6k152/view?usp=sharing]
