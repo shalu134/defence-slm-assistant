@@ -56,6 +56,4 @@ Prototype completed. Further testing and evaluation are required.
 download the trained model:
 [https://drive.google.com/file/d/1pcNPqlxxFuCKLFPeYbfKxfm_0LL6k152/view?usp=sharing]
 # project report
-Download the final project report: 
-[Defence SLM Project Report (PDF)]
-(./Defence_SLM_Project_Report.pdf)
+[Download Project Report (PDF)](./Defence_SLM_Project_Report.pdf)
