@@ -36,6 +36,14 @@ This project is a Python-based Defence Document Assistant designed to help users
 # Limitations
 
 This is an experimental prototype. Acronym expansion currently uses a dictionary-based baseline, and summarization uses a simple extractive baseline. The fine-tuned model requires further evaluation.
+Limitations
+
+- The fine-tuned FLAN-T5-small model did not consistently generate correct acronym expansions.
+- The 7B–14B model baseline was not evaluated due to limited computing resources.
+- The safety filter uses basic keyword matching and requires further improvement.
+- BERTScore and ROUGE results are preliminary and need evaluation on a larger dataset.
+- CPU inference time was measured using a single test input and is not a full performance benchmark.
+- The summarization component uses a simple extractive baseline.
 
 # Safety
 
