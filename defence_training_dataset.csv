@@ -1,0 +1,25 @@
+term,expected_expansion,context,source,source_url,verification_status,context_contains_term
+DAP,Defence Acquisition Procedure,The Ministry of Defence promulgated DAP 2020.,"PIB, 28 September 2020",https://www.pib.gov.in/PressReleasePage.aspx?PRID=1805749,Verified from official PIB,True
+MoD,Ministry of Defence,The MoD promulgated Defence Acquisition Procedure 2020.,"PIB, 28 September 2020",https://www.india.gov.in/category/defence-foreign-affairs/ministry/ministry-of-defence-1531939293121080,Verified from National Portal of India,True
+AoN,Acceptance of Necessity,The Defence Acquisition Council accorded Acceptance of Necessity (AoN) for proposals.,"PIB, 14 March 2022",https://www.pib.gov.in/PressReleasePage.aspx?PRID=1907642,Verified from official PIB,True
+IDDM,"Indigenously Designed, Developed and Manufactured",Buy Indian IDDM is given priority in procurement.,"PIB, 4 April 2022",https://www.pib.gov.in/PressReleasePage.aspx?PRID=1519140,Verified from official PIB,True
+PCIP,Pre-Contract Integrity Pact,PCIP supports transparency in defence procurement.,"PIB, 14 March 2022",https://www.pib.gov.in/PressReleasePage.aspx?PRID=1805749,Verified from official PIB,True
+RFI,Request for Information,The RFI (Request for Information) is used to collect information before procurement.,PIB Ministry of Defence,,Term verified from official PIB source,True
+RFP,Request for Proposal,The RFP (Request for Proposal) invites vendors to submit their proposals.,PIB Ministry of Defence,,Term verified from official PIB source,True
+ToT,Transfer of Technology,ToT (Transfer of Technology) is considered in defence procurement.,PIB Ministry of Defence,,Term verified from official PIB source,True
+DAC,Defence Acquisition Council,The official MoD acronym table lists DAC.,MoD Acronyms PDF,,Source identified,True
+DDP,Department of Defence Production,The official MoD acronym table lists DDP.,MoD Acronyms PDF,,Source identified,True
+DPB,Defence Procurement Board,The official MoD acronym table lists DPB.,MoD Acronyms PDF,,Source identified,True
+OEM,Original Equipment Manufacturer,The official MoD acronym table lists OEM.,MoD Acronyms PDF,,Source identified,True
+CNC,Contract Negotiation Committee,The official MoD acronym table lists CNC.,MoD Acronyms PDF,,Source identified,True
+QR,Qualitative Requirements,"In defence procurement, QR refers to Qualitative Requirements.",Defence Acquisition Procedure 2020,,Needs verification,
+CKD,Completely Knocked Down,Completely Knocked Down was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+DGAQA,Director General of Aeronautical Quality Assurance,Director General of Aeronautical Quality Assurance was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+DGNAI,Director General Naval Armament Inspectorate,Director General Naval Armament Inspectorate was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+DGQA,Director General of Quality Assurance,Director General of Quality Assurance was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+DRDO,Defence Research and Development Organisation,Defence Research and Development Organisation was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+EMC,Electro Magnetic Compatibility,Electro Magnetic Compatibility was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+EMI,Electro Magnetic Interference,Electro Magnetic Interference was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+EPP,Enhanced Performance Parameters,Enhanced Performance Parameters was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+ESP,Engineering Support Package,Engineering Support Package was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
+FET,Field Evaluation Trials,Field Evaluation Trials was mentioned in the defence procurement document.,DAP 2020 Appendix T,https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf,Glossary verified; context synthetic,False
