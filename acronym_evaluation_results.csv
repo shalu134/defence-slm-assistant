@@ -1,0 +1,101 @@
+term,expected,predicted,is_ambiguous,correct
+AMC,Annual Maintenance Contract,Term not found in dataset,False,False
+ATP,Acceptance Test Procedure,Term not found in dataset,False,False
+CAMC,Comprehensive Annual Maintenance Contract,Term not found in dataset,False,False
+CKD,Completely Knocked Down,Completely Knocked Down,False,True
+DGAQA,Director General of Aeronautical Quality Assurance,Director General of Aeronautical Quality Assurance,False,True
+DGNAI,Director General Naval Armament Inspectorate,Director General Naval Armament Inspectorate,False,True
+DGQA,Director General of Quality Assurance,Director General of Quality Assurance,False,True
+DRDO,Defence Research and Development Organisation,Defence Research and Development Organisation,False,True
+EMC,Electro Magnetic Compatibility,Electro Magnetic Compatibility,False,True
+EMI,Electro Magnetic Interference,Ambiguous - needs more context,False,False
+EPP,Enhanced Performance Parameters,Enhanced Performance Parameters,False,True
+ESP,Engineering Support Package,Engineering Support Package,False,True
+FET,Field Evaluation Trials,Field Evaluation Trials,False,True
+GoI,Government of India,Term not found in dataset,False,False
+IC,Indigenous Content,Ambiguous - needs more context,False,False
+ICG,Indian Coast Guard,Term not found in dataset,False,False
+IM,Indigenously Manufactured,Term not found in dataset,False,False
+IP,Integrity Pact,Ambiguous - needs more context,False,False
+IPBG,Integrity Pact Bank Guarantee,Term not found in dataset,False,False
+LRU,Line Replaceable Unit,Term not found in dataset,False,False
+NCNC,No Cost No Commitment,Term not found in dataset,False,False
+OTE,Open Tender Enquiry,Term not found in dataset,False,False
+PA,Production Agency,Ambiguous - needs more context,False,False
+QA,Quality Assurance,Ambiguous - needs more context,False,False
+TEC,Technical Evaluation Committee,Term not found in dataset,False,False
+MET,Maintainability Evaluation Trial,Term not found in dataset,False,False
+MRLS,Manufacturer Recommended List of Spares,Term not found in dataset,False,False
+M-ToT,Maintenance Transfer of Technology,Term not found in dataset,False,False
+SPB,Services Procurement Board,Term not found in dataset,False,False
+SHQ,Service Headquarters,Term not found in dataset,False,False
+SQR,Services Qualitative Requirements,Term not found in dataset,False,False
+PSQR,Preliminary Services Qualitative Requirements,Term not found in dataset,False,False
+SoC,Statement of Case,Term not found in dataset,False,False
+CFA,Competent Financial Authority,Term not found in dataset,False,False
+AAP,Annual Acquisition Plan,Term not found in dataset,False,False
+LRU,Line Replaceable Unit,Term not found in dataset,False,False
+IP,Integrity Pact,Ambiguous - needs more context,False,False
+IPBG,Integrity Pact Bank Guarantee,Term not found in dataset,False,False
+OTE,Open Tender Enquiry,Term not found in dataset,False,False
+PA,Production Agency,Ambiguous - needs more context,False,False
+TEC,Technical Evaluation Committee,Term not found in dataset,False,False
+QA,Quality Assurance,Ambiguous - needs more context,False,False
+ICG,Indian Coast Guard,Term not found in dataset,False,False
+LRU,Line Replaceable Unit,Term not found in dataset,False,False
+DGAQA,Director General of Aeronautical Quality Assurance,Term not found in context,False,False
+DGNAI,Director General Naval Armament Inspectorate,Term not found in context,False,False
+DGQA,Director General of Quality Assurance,Term not found in context,False,False
+DRDO,Defence Research and Development Organisation,Term not found in context,False,False
+EMC,Electro Magnetic Compatibility,Term not found in context,False,False
+EMI,Electro Magnetic Interference,Ambiguous - needs more context,False,False
+IP,Integrity Pact,Ambiguous - needs more context,False,False
+IC,Indigenous Content,Ambiguous - needs more context,False,False
+PA,Production Agency,Ambiguous - needs more context,False,False
+QA,Quality Assurance,Ambiguous - needs more context,False,False
+ToT,Transfer of Technology,Ambiguous - needs more context,False,False
+ICG,Indian Coast Guard,Term not found in dataset,False,False
+OTE,Open Tender Enquiry,Term not found in dataset,False,False
+SRU,Shop Replaceable Unit,Term not found in dataset,False,False
+IPBG,Integrity Pact Bank Guarantee,Term not found in dataset,False,False
+EPP,Enhanced Performance Parameters,Enhanced Performance Parameters,False,True
+AAP,Annual Acquisition Plan,Term not found in dataset,False,False
+PSQR,Preliminary Services Qualitative Requirements,Term not found in dataset,False,False
+SQR,Services Qualitative Requirements,Term not found in dataset,False,False
+SoC,Statement of Case,Term not found in dataset,False,False
+CFA,Competent Financial Authority,Term not found in dataset,False,False
+IM,Indigenously Manufactured,Term not found in dataset,False,False
+SKD,Semi Knocked Down,Term not found in dataset,False,False
+NCNC,No Cost No Commitment,Term not found in dataset,False,False
+TEC,Technical Evaluation Committee,Term not found in dataset,False,False
+SRU,Shop Replaceable Unit,Term not found in dataset,False,False
+IDDM,"Indigenously Designed, Developed and Manufactured","Indigenously Designed, Developed and Manufactured",False,True
+MoD,Ministry of Defence,Ministry of Defence,False,True
+AoN,Acceptance of Necessity,Acceptance of Necessity,False,True
+DAC,Defence Acquisition Council,Defence Acquisition Council,False,True
+OEM,Original Equipment Manufacturer,Original Equipment Manufacturer,False,True
+ESP,Engineering Support Package,Engineering Support Package,False,True
+FET,Field Evaluation Trials,Field Evaluation Trials,False,True
+GoI,Government of India,Term not found in dataset,False,False
+MRLS,Manufacturer Recommended List of Spares,Term not found in dataset,False,False
+M-ToT,Maintenance Transfer of Technology,Term not found in dataset,False,False
+CAMC,Comprehensive Annual Maintenance Contract,Term not found in dataset,False,False
+AMC,Annual Maintenance Contract,Term not found in dataset,False,False
+ATP,Acceptance Test Procedure,Term not found in dataset,False,False
+MET,Maintainability Evaluation Trial,Term not found in dataset,False,False
+SPB,Services Procurement Board,Term not found in dataset,False,False
+DAP,Defence Acquisition Procedure,Ambiguous - needs more context,False,False
+DDP,Department of Defence Production,Department of Defence Production,False,True
+DPB,Defence Procurement Board,Defence Procurement Board,False,True
+RFI,Request for Information,Ambiguous - needs more context,False,False
+RFP,Request for Proposal,Request for Proposal,False,True
+IP,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+IC,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+PA,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+DAP,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+RFI,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+CNC,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+EMI,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+QA,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+QR,Ambiguous - needs more context,Ambiguous - needs more context,True,True
+ToT,Ambiguous - needs more context,Ambiguous - needs more context,True,True

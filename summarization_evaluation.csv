@@ -1,0 +1,2 @@
+summary_word_count,rouge1_f1,rouge2_f1,rougeL_f1,hallucination_rate
+120,0.3,0.012658227848101266,0.175,0.0
