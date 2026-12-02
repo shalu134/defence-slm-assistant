@@ -57,3 +57,6 @@ download the trained model:
 [https://drive.google.com/file/d/1pcNPqlxxFuCKLFPeYbfKxfm_0LL6k152/view?usp=sharing]
 # project report
 [Download Project Report (PDF)](./Defence_SLM_Project_Report.pdf)
+
+#project demo video
+[https://drive.google.com/file/d/1aaV1JUKFtOI7iSnBy79sNpxCl6K69RxJ/view?usp=sharing]
